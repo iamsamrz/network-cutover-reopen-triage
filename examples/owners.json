@@ -1,0 +1,8 @@
+{
+  "checks": {
+    "Site A routing neighbor": "Routing team",
+    "Site B optics": "Monitoring team"
+  },
+  "baseline_drift": "Change owner",
+  "evidence_gap": "Monitoring team"
+}
