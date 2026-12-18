@@ -36,4 +36,6 @@ Valid runs save `ticket-draft.md` and `actions.json`. Exit 0 means no action is 
 
 Run unit tests with `python3 -m unittest discover -s tests -v`. GitHub Actions tests Python 3.9 and 3.14 and uploads all four demo drafts and action lists.
 
+CI also enforces 95% combined line and branch coverage for the triage CLI. To inspect coverage locally with Python 3.14, install `coverage==7.15.4`, run `python -m coverage run --branch --source=triage -m unittest discover -s tests -v`, then run `python -m coverage report -m --precision=2`.
+
 [Changelog](CHANGELOG.md)
